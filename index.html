@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Связный список</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Линейный связный список</h1>
+        
+        <div class="controls">
+            <input type="text" id="nodeValue" placeholder="Введите значение узла" />
+            <button id="addButton">➕ Добавить узел</button>
+            <button id="removeButton">🗑 Удалить последний</button>
+            <button id="clearButton">🧹 Очистить список</button>
+        </div>
+
+        <div id="listContainer">
+            <div id="listVisualization"></div>
+        </div>
+
+        <div id="info">
+            <p>Количество узлов: <span id="nodeCount">0</span></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
